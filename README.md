@@ -1,6 +1,7 @@
 ---
 library_name: transformers
-license: apache-2.0
+license: other
+license_name: qwen
 license_link: https://huggingface.co/huihui-ai/Qwen2.5-72B-Instruct-abliterated/blob/main/LICENSE
 language:
 - en
