@@ -19,6 +19,13 @@ tags:
 This is an uncensored version of [Qwen/Qwen2.5-72B-Instruct](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct) created with abliteration (see [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) to know more about it).
 This is a crude, proof-of-concept implementation to remove refusals from an LLM model without using TransformerLens. 
 
+## ollama
+
+You can use [huihui_ai/qwen2.5-abliterate:72b](https://ollama.com/huihui_ai/qwen2.5-abliterate:72b) directly, 
+```
+ollama run huihui_ai/qwen2.5-abliterate:72b
+```
+
 ## Usage
 You can use this model in your applications by loading it with Hugging Face's `transformers` library:
 
