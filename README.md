@@ -114,3 +114,9 @@ while True:
 
 ```
 
+## Evaluations
+
+![image/png](https://cdn-uploads.huggingface.co/production/uploads/66228dc4c8920ec3513dc81a/5X_nBBpH-oHeVD-h_dqoz.png)
+
+[open-llm-leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard#/)
+
