@@ -3,27 +3,7 @@ library_name: transformers
 license: other
 license_name: qwen
 license_link: https://huggingface.co/huihui-ai/Qwen2.5-72B-Instruct-abliterated/blob/main/LICENSE
-language:
-- zho
-- eng
-- fra
-- spa
-- por
-- deu
-- ita
-- rus
-- jpn
-- kor
-- vie
-- tha
-- ara
-pipeline_tag: text-generation
-base_model: Qwen/Qwen2.5-72B-Instruct
-tags:
-- chat
-- abliterated
-- uncensored
----
+
 
 # huihui-ai/Qwen2.5-72B-Instruct-abliterated
 
@@ -113,10 +93,4 @@ while True:
     print(f"Qwen: {response}")
 
 ```
-
-## Evaluations
-
-![image/png](https://cdn-uploads.huggingface.co/production/uploads/66228dc4c8920ec3513dc81a/5X_nBBpH-oHeVD-h_dqoz.png)
-
-[open-llm-leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard#/)
 
